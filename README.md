@@ -53,6 +53,18 @@ Every guest also signed in at the door, which covered our liability waiver and g
 - **Making sure everyone had access,** including scholarship families.
 - **Planning volunteers.** As membership grew, the numbers showed how many people each meetup needed: one volunteer at each station and two at sign-in and checkout. That told us when to recruit and train new volunteers, and how many. I also built the volunteer signup process, so we knew ahead of time who was covering each station.
 
+## Tech stack
+
+Everything ran on free or low-cost tools that volunteers already knew how to use.
+
+| Tool | What it did |
+|---|---|
+| Google Forms | Checkout and check-in at meetups |
+| Google Sheets | Response sheet, inventory, and tracking |
+| Email reminders | Due date reminders before the next meetup |
+| Phones and tablets | Ran the form at the checkout table, including tablets bought for the library |
+| PayPal and a card reader | Memberships, late fees, and the occasional checkout fee, back before tap to pay |
+
 ## From instinct to evidence
 
 At the time, a lot of the analysis happened in my head. I watched the response sheet, knew which carriers never made it back to the shelf, and made buying decisions from that. It worked, but it lived with me. This repo shows what that analysis looks like written down, so anyone can see it, check it, and act on it.
@@ -85,7 +97,7 @@ These findings come from the sample data in this repo:
 7. **The monthly meetup did nearly all the lending:** 96% of all checkouts. Workshops were a members-only benefit for specialized teaching, so we only brought carriers someone had requested ahead of time. Play dates, which we tried in the summer, were about connection, not lending: we brought one carrier of each type to show and teach, and part of our mission was easing postpartum isolation. Turnout was low, so they were dropped.
 8. **Almost every borrower was a member:** 99.6% of checkouts. 18 new families joined at checkout, and only one checkout all year paid the $10 non-member fee.
 9. **Scholarship members borrowed just like paid members:** 92% of scholarship families borrowed during the year, vs. 85% of paid families, and they averaged 4.2 checkouts each vs. 4.0. The scholarship never became a barrier to using the library.
-10. **Late returns were rare:** only 5 all year, a 99% on-time rate, and 3 of them came from the same family. Reminder emails did their job, and the exception called for a conversation with one family, not stricter rules for everyone.
+10. **Late returns were rare:** only 5 all year, a 99% on-time rate, and 3 of them came from the same family. Reminder emails did their job. We had a late fee, but we waived it for that one family, because getting the carrier back mattered more than the fee. The exception called for a conversation with one family, not stricter rules for everyone.
 11. **One carrier was lost:** a ring sling lent at a tabling event without contact information never came back. That's one lost carrier in 488 checkouts.
 12. **What to bring to meetups:** the 30 most-borrowed carriers covered 57% of all checkouts.
 
