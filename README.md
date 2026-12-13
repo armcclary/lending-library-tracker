@@ -109,13 +109,13 @@ That last one is the one I wish I'd used. I brought the entire library to every 
 - **Build the policy into the process.** Putting member status on the form meant every volunteer handled fees and memberships the same way, without needing to ask me.
 - **Use data to protect people, not to judge them.** The scholarship check measured whether the program was working for families, not whether families deserved help. The late-returns finding pointed to one conversation, not new rules that would have punished everyone.
 - **Good data governance is good business.** Limiting who could see what, and using sensitive data only for a stated purpose, built trust with families. That trust kept them coming back, and it made our records easy to defend if we were ever audited.
-- **Analysis in your head doesn't scale.** I knew the library well, but nobody else could see what I saw. Writing it down is what turns a hunch into a decision others can make.
+- **Analysis in your head doesn't scale.** I knew the library well, but nobody else could see what I saw. Writing it down is what turns one person's knowledge into decisions others can make too.
 
 ## Then vs. now
 
 ```mermaid
 flowchart TB
-  subgraph then["Then: Google Forms and gut feel"]
+  subgraph then["Then: Google Forms and analysis in my head"]
     direction LR
     A1[Google Form] --> A2[Response sheet] --> A3[Watching it<br/>in my head] --> A4[Decisions<br/>by memory]
   end
