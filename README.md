@@ -1,6 +1,6 @@
 # Lending Library Tracker
 
-**Where it started.** From 2012 to 2022 I founded and ran Green Mountain Babywearers, a Vermont nonprofit that helped families learn to carry their babies safely. It went by a few earlier names before 2017. One of our biggest programs was a lending library of baby carriers. At its peak, it held somewhere between 50 and 100 carriers across four types: woven wraps, ring slings, meh dais, and soft structured carriers. Families could borrow a carrier, take it home, and find out what worked before spending money on one.
+**Where it started.** From 2012 to 2022 I founded and ran Green Mountain Babywearers, a Vermont nonprofit that helped families learn to carry their babies. It went by a few earlier names before 2017. One of our biggest programs was a lending library of baby carriers. At its peak, it held somewhere between 50 and 100 carriers across four types: woven wraps, ring slings, meh dais, and soft structured carriers. Families could borrow a carrier, take it home, and find out what worked before spending money on one.
 
 The heart of it was our monthly meetup on the second Saturday of every month, which I ran for ten years. That's where nearly all the lending happened. Around it we built community: members-only workshops on specialized topics like tandem wearing and big kid wearing, a big fundraiser with a raffle for International Babywearing Week every October, a World Breastfeeding Week event in August, and tables at a couple of community events each year.
 
