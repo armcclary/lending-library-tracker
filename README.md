@@ -161,6 +161,7 @@ At the time, I didn't know grant funding existed for groups like ours. Looking b
 - [Meetup Operations Tracker](https://github.com/armcclary/meetup-operations-tracker): how every meetup ran, from sign-in and staffing to volunteer training.
 - [International Babywearing Week](https://github.com/armcclary/meetup-operations-tracker#our-biggest-event-international-babywearing-week): how our biggest event of the year ran, and how it helped pay for new carriers.
 - [Matching Dashboard](https://github.com/armcclary/matching-dashboard-2021): a different kind of project, a team performance dashboard I first built in Excel in 2021.
+- [Marketing Dashboard](https://github.com/armcclary/marketing-dashboard-2021): connecting web, email, and booking data with fuzzy matching, recreated with sample data.
 
 ## Files
 
