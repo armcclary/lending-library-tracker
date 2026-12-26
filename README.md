@@ -2,7 +2,7 @@
 
 **Where it started.** From 2012 to 2022 I founded and ran Green Mountain Babywearers, a Vermont nonprofit that helped families learn to carry their babies. It went by a few earlier names before 2017, including Babywearing International of Greater Burlington. One of our biggest programs was a lending library of baby carriers. At its peak, it held somewhere between 50 and 100 carriers across four types: woven wraps, ring slings, meh dais, and soft structured carriers. Families could borrow a carrier, take it home, and find out what worked before spending money on one.
 
-The heart of it was our monthly meetup on the second Saturday of every month, which I ran for ten years. That's where nearly all the lending happened. Around it we built community: members-only workshops on specialized topics like tandem wearing and big kid wearing, a big fundraiser with a raffle for International Babywearing Week every October, a World Breastfeeding Week event in August, and tables at a couple of community events each year.
+The heart of it was our monthly meetup on the second Saturday of every month, which I ran for ten years. That's where nearly all the lending happened. Around it we built community: members-only workshops on specialized topics like tandem wearing and big kid wearing, a big fundraiser with a raffle for [International Babywearing Week](https://github.com/armcclary/meetup-operations-tracker#our-biggest-event-international-babywearing-week) every October, a World Breastfeeding Week event in August, and tables at a couple of community events each year.
 
 I built the check-in and check-out system that ran the library, using Google Forms and Sheets, because that's what we had: no budget for software, and volunteers who needed something they could use at a meetup on their phones or on the tablets we kept for checkout. For a long time I also stored and managed the library myself, until I handed it off to another volunteer.
 
@@ -159,6 +159,8 @@ At the time, I didn't know grant funding existed for groups like ours. Looking b
 ## Related
 
 - [Meetup Operations Tracker](https://github.com/armcclary/meetup-operations-tracker): how every meetup ran, from sign-in and staffing to volunteer training.
+- [International Babywearing Week](https://github.com/armcclary/meetup-operations-tracker#our-biggest-event-international-babywearing-week): how our biggest event of the year ran, and how it helped pay for new carriers.
+- [Matching Dashboard](https://github.com/armcclary/matching-dashboard-2021): a different kind of project, a team performance dashboard I first built in Excel in 2021.
 
 ## Files
 
